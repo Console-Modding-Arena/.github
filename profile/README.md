@@ -70,5 +70,5 @@ Our tools stand on the work of the PS4 scene. Thank you to:
 - **ctn123 and SiSTRo (GoldHEN team):** ps4debug updates for 9.00 and newer firmwares, with special thanks to Kameleon ([GoldHEN/ps4debug](https://github.com/GoldHEN/ps4debug))
 - **SiSTRo and the GoldHEN team:** [GoldHEN](https://github.com/GoldHEN/GoldHEN)
 - **Skiffaw (Matrix):** the original PS4 Memory Editor
-- **tekken57:** the WWE 2K19 trainer and addresses
+- **tekken57:** the WWE 2K19 trainer, addresses, [video](https://www.youtube.com/watch?v=Pyz64HosuIc) and [tutorial](https://www.psxhax.com/threads/wwe-2k19-ps4-mod-ports-and-modding-tutorial-by-tekken57.8221/)
 - **Pozzum, Tich and Caveman:** WWE 2K19 memory tables
