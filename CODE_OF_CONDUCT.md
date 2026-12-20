@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Console Modding Arena is a place to build, share and learn console modding tools. Everyone is welcome, from first-time modders to long-time developers.
+Console Modding Arena is a place to build, share and learn PS4 modding tools. Everyone is welcome, from first-time modders to long-time developers.
 
 ## Expected
 

@@ -12,8 +12,8 @@ body:
   - type: input
     id: target
     attributes:
-      label: Console, firmware and game
-      placeholder: PS4 9.00, WWE 2K19 CUSA12320 v1.04
+      label: Firmware and game
+      placeholder: 9.00, WWE 2K19 CUSA12320 v1.04
   - type: textarea
     id: existing
     attributes:
