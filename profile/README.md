@@ -12,7 +12,7 @@ That's the idea behind Console Modding Arena: one home for every tool I make or 
 
 | Tool | Firmware | Game | Status | Download | Guide |
 |------|--------------------|------|--------|----------|-------|
-| [PS4 Memory Editor 9.00](https://github.com/Console-Modding-Arena/ps4-memory-editor-900) | 9.00 (GoldHEN + ps4debug) | WWE 2K19 (CUSA12320, v1.04) | Pre-release, needs hardware testers | [v0.1.0](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/releases/latest) | [How to use](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/blob/main/docs/how-to/README.md) |
+| [PS4 Memory Editor 9.00](https://github.com/Console-Modding-Arena/ps4-memory-editor-900) | 9.00 (GoldHEN + ps4debug) | WWE 2K19 (CUSA12320, v1.04) | Pre-release, needs hardware testers | [v0.2.0](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/releases/tag/v0.2.0) | [How to use](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/blob/main/docs/how-to/README.md) |
 
 New tools get added to this table as they are released.
 
