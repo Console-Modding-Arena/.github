@@ -1,6 +1,8 @@
 # Console Modding Arena
 
-**Home of our console modding tools.** Every tool we build or port for modding games on jailbroken consoles is posted here: memory editors, trainers, save and slot tools, with source code, tests and ready-to-run downloads.
+**This is where I build and publish my console modding tools, especially for the PS4.**
+
+That's the idea behind Console Modding Arena: one home for every tool I make or port for modding games on jailbroken consoles. Memory editors, trainers, save and slot tools, all with source code, tests and ready-to-run downloads. PS4 comes first, and other consoles will follow.
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/UhgCaxv9ZY)
 
