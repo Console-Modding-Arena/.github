@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in a tool is broken or behaves wrongly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do **not** attach game files, other people's saves, or copyrighted assets.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and version
+      placeholder: PS4 Memory Editor 9.00, v0.1.0
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: Console and firmware
+      placeholder: PS4 Slim, 9.00
+    validations:
+      required: true
+  - type: input
+    id: payloads
+    attributes:
+      label: HEN and payload versions
+      placeholder: GoldHEN 2.4b18, ps4debug v1.1.19
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game, ID and update
+      placeholder: WWE 2K19, CUSA12320, v1.04
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Connect
+        2. Select eboot.bin
+        3. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected and what happened
+      description: Include the exact error text or status line.
+    validations:
+      required: true
+  - type: dropdown
+    id: hardware
+    attributes:
+      label: Tested on a real console?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true

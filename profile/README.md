@@ -1,0 +1,65 @@
+# Console Modding Arena
+
+**Home of our console modding tools.** Every tool we build or port for modding games on jailbroken consoles is posted here: memory editors, trainers, save and slot tools, with source code, tests and ready-to-run downloads.
+
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/UhgCaxv9ZY)
+
+---
+
+## Tools
+
+| Tool | Console / firmware | Game | Status | Download |
+|------|--------------------|------|--------|----------|
+| [PS4 Memory Editor 9.00](https://github.com/Console-Modding-Arena/ps4-memory-editor-900) | PS4 9.00 (GoldHEN + ps4debug) | WWE 2K19 (CUSA12320, v1.04) | Pre-release, needs hardware testers | [v0.1.0](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/releases/latest) |
+
+New tools get added to this table as they are released.
+
+### PS4 Memory Editor 9.00
+
+A port of Skiffaw's PS4 Memory Editor and tekken57's WWE 2K19 trainer from 5.05 to **firmware 9.00**:
+
+- Peek, poke and dump game memory over ps4debug
+- WWE 2K19: wrestler info (pofo), movesets, teams, universe saves, unlimited money
+- **Slot Batch Builder:** pick any of the 409 superstar slots, drop in a pofo or moveset, edit height, gender, entrances and victory animations, then build one injectable file per table
+- Safety checks before every write, so a wrong address never overwrites random game memory
+
+---
+
+## Getting a tool
+
+1. Open the tool's repository and go to **Releases**. Download the zip from the latest release.
+2. Read the tool's README for setup. Most PS4 tools here need:
+   - a PS4 on a supported firmware with **GoldHEN** loaded
+   - the **ps4debug** payload from [GoldHEN/ps4debug](https://github.com/GoldHEN/ps4debug/releases) (we do not redistribute it)
+   - a Windows PC on the same network
+3. **Always dump before you poke.** Keep a copy of the original data so you can restore it.
+
+Pre-releases are builds that pass all automated tests but have not been confirmed on a real console yet. Testers welcome: report back on Discord or open an issue.
+
+Every push is built and tested automatically (GitHub Actions). Each run also uploads the build as an artifact, so you can grab the very latest from a repo's **Actions** tab.
+
+---
+
+## Ground rules
+
+- **Your console, your games.** Tools here are for modding games you own on consoles you own.
+- **No piracy.** Do not ask for, share or link game files, backups or copyrighted assets.
+- **Offline only.** No tools for cheating in online play or against other players.
+- **Back up first.** Memory and save edits can corrupt saves. Dump and keep originals.
+- **Credit the original authors.** Most console tools build on years of community work. Our READMEs credit everyone whose work we build on, and we expect the same from forks.
+
+---
+
+## Community and support
+
+- **Discord:** [discord.gg/UhgCaxv9ZY](https://discord.gg/UhgCaxv9ZY) for questions, testing, mod showcases and requests.
+- **Bugs:** open an issue in the tool's repository. Include console, firmware, payload version, game ID and update.
+- **Tool requests:** open a tool request issue or ask on Discord.
+
+## Contributing
+
+Pull requests are welcome. See [CONTRIBUTING.md](https://github.com/Console-Modding-Arena/.github/blob/main/CONTRIBUTING.md). In short: keep changes small, add tests for logic, and test on real hardware where tests cannot reach.
+
+## Credits
+
+Our tools stand on the work of the console scene, including golden (ps4debug), the GoldHEN team (SiSTRo, Ctn and others), Skiffaw, tekken57, Pozzum, Tich and Caveman. Thank you.

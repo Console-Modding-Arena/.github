@@ -1,0 +1,28 @@
+name: Tool or feature request
+description: Ask for a new tool, a firmware port, or a feature in an existing tool
+labels: [request]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want to do?
+      description: Describe the goal, not just the solution.
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Console, firmware and game
+      placeholder: PS4 9.00, WWE 2K19 CUSA12320 v1.04
+  - type: textarea
+    id: existing
+    attributes:
+      label: Existing tools or research
+      description: Links to older tools, address tables or threads this could build on (credit the authors).
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Ground rules
+      options:
+        - label: This is for games I own, offline use only, and needs no pirated files.
+          required: true
