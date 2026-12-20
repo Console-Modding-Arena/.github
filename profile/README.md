@@ -64,4 +64,11 @@ Pull requests are welcome. See [CONTRIBUTING.md](https://github.com/Console-Modd
 
 ## Credits
 
-Our tools stand on the work of the PS4 scene, including golden (ps4debug), the GoldHEN team (SiSTRo, Ctn and others), Skiffaw, tekken57, Pozzum, Tich and Caveman. Thank you.
+Our tools stand on the work of the PS4 scene. Thank you to:
+
+- **golden:** ps4debug and libdebug
+- **ctn123 and SiSTRo (GoldHEN team):** ps4debug updates for 9.00 and newer firmwares, with special thanks to Kameleon ([GoldHEN/ps4debug](https://github.com/GoldHEN/ps4debug))
+- **SiSTRo and the GoldHEN team:** [GoldHEN](https://github.com/GoldHEN/GoldHEN)
+- **Skiffaw (Matrix):** the original PS4 Memory Editor
+- **tekken57:** the WWE 2K19 trainer and addresses
+- **Pozzum, Tich and Caveman:** WWE 2K19 memory tables
