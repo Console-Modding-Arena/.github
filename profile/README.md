@@ -14,6 +14,7 @@ That's the idea behind Console Modding Arena: one home for every tool I make or 
 |------|--------------------|------|--------|----------|-------|
 | [PS4 Memory Editor 9.00](https://github.com/Console-Modding-Arena/ps4-memory-editor-900) | 9.00 (GoldHEN + ps4debug) | WWE 2K19 (CUSA12320, v1.04) | Pre-release, needs hardware testers | [v0.2.0](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/releases/tag/v0.2.0) | [How to use](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/blob/main/docs/how-to/README.md) |
 | [WWE 2K23 PS4 Modding Wiki](https://github.com/Console-Modding-Arena/wwe-2k23-ps4-modding) | 5.05 to 9.00 (GoldHEN) | WWE 2K23 (update 1.16 or lower) | Guide, tested by the author on 1.16 | Not needed (guide) | [Read the wiki](https://console-modding-arena.github.io/wwe-2k23-ps4-modding/) |
+| [WWE 2K19 PS4 Modding Wiki](https://github.com/Console-Modding-Arena/wwe-2k19-ps4-modding) | 5.05 to 9.00 (GoldHEN) | WWE 2K19 (CUSA12320, update 1.04) | Guide, method 1 recorded by the author on 9.00 | Not needed (guide) | [Read the wiki](https://console-modding-arena.github.io/wwe-2k19-ps4-modding/) |
 
 New tools get added to this table as they are released.
 
