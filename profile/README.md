@@ -1,8 +1,8 @@
 # Console Modding Arena
 
-**This is where I build and publish my PS4 modding tools.**
+**This is where I build and publish my PS4 modding tools and game ports.**
 
-That's the idea behind Console Modding Arena: one home for every tool I make or port for modding games on a jailbroken PS4. Memory editors, trainers, save and slot tools, all with source code, tests and ready-to-run downloads.
+That's the idea behind Console Modding Arena: one home for every tool I make or port for modding games on a jailbroken PS4, and for native PS4 ports of games. Memory editors, trainers, save and slot tools, recomp toolchains, all with source code, tests and ready-to-run downloads.
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/UhgCaxv9ZY)
 
@@ -14,9 +14,21 @@ That's the idea behind Console Modding Arena: one home for every tool I make or 
 |------|--------------------|------|--------|----------|-------|
 | [PS4 Memory Editor 9.00](https://github.com/Console-Modding-Arena/ps4-memory-editor-900) | 9.00 (GoldHEN + ps4debug) | WWE 2K19 (CUSA12320, v1.04) | Pre-release, needs hardware testers | [v0.2.0](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/releases/tag/v0.2.0) | [How to use](https://github.com/Console-Modding-Arena/ps4-memory-editor-900/blob/main/docs/how-to/README.md) |
 | [WWE 2K23 PS4 Modding Wiki](https://github.com/Console-Modding-Arena/wwe-2k23-ps4-modding) | 5.05 to 9.00 (GoldHEN) | WWE 2K23 (update 1.16 or lower) | Guide, tested by the author on 1.16 | Not needed (guide) | [Read the wiki](https://console-modding-arena.github.io/wwe-2k23-ps4-modding/) |
+| [PS4 Recomp Toolchain](https://github.com/Console-Modding-Arena/PS4-Recomp-Toolchain) | 9.00 (GoldHEN) | Any ReXGlue Xbox 360 recomp | Working, powers the game ports below | [Toolchain bundle](https://github.com/Console-Modding-Arena/PS4-Recomp-Toolchain/releases/tag/ps4-toolchain-6163727) | [README](https://github.com/Console-Modding-Arena/PS4-Recomp-Toolchain#readme) |
 | [WWE 2K19 PS4 Modding Wiki](https://github.com/Console-Modding-Arena/wwe-2k19-ps4-modding) | 5.05 to 9.00 (GoldHEN) | WWE 2K19 (CUSA12320, update 1.04) | Guide, method 1 recorded by the author on 9.00 | Not needed (guide) | [Read the wiki](https://console-modding-arena.github.io/wwe-2k19-ps4-modding/) |
 
 New tools get added to this table as they are released.
+
+## Games
+
+Native PS4 ports of Xbox 360 games, built with the PS4 Recomp Toolchain. You bring your own legally dumped disc and title update; the repos contain no game files.
+
+| Game | Firmware | Status | Availability |
+|------|----------|--------|--------------|
+| WWE All Stars | 9.00 (GoldHEN) | Boots, menus and full matches at about 60 FPS, clean exit | Not public yet |
+| WWE SmackDown vs. Raw 2007 | 9.00 (GoldHEN) | In development | Not public yet |
+
+Games get a repository link here when they go public.
 
 ### PS4 Memory Editor 9.00
 
